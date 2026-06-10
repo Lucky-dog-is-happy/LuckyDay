@@ -1,0 +1,26 @@
+# Built outputs
+/build/
+/app/build/
+/app/release/
+
+# Gradle
+/.gradle/
+local.properties
+gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+/.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kotlin
+*.class
+
+# Debug
+*.hprof
+
+# opencode
+/.kunsdd/
